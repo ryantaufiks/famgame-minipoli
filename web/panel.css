@@ -1,0 +1,31 @@
+/* Panel aset & tukar: dipakai layar TV dan HP. */
+.panel { display: flex; flex-direction: column; gap: .7rem; }
+.panel > * { flex: none; }
+.panel b { font-weight: 700; }
+.panel h3 { font-size: 1rem; margin-top: .4rem; }
+.panel .ringkas { display: flex; justify-content: space-between; gap: 1rem; }
+.panel .kosong { opacity: .75; text-align: center; padding: .4rem; }
+.panel button { font-size: 1rem; padding: .55rem .8rem; --tebal: .22rem; }
+.panel .aset { border-left: .5rem solid var(--k); border-radius: 8px; background: #fffdf7; box-shadow: inset 0 0 0 1.5px #0e1b3333; overflow: hidden; }
+.panel .baris { display: flex; width: 100%; justify-content: space-between; align-items: center; gap: .6rem; text-align: left; background: none; color: inherit; box-shadow: none; border-radius: 0; padding: .45rem .7rem; }
+.panel .baris small { font-weight: 400; opacity: .85; white-space: nowrap; }
+.panel .baris span > * { display: block; }
+.panel .gadai b { text-decoration: line-through; opacity: .7; }
+.panel .aksi-aset { display: flex; flex-wrap: wrap; gap: .7rem; padding: .25rem .8rem .75rem; }
+.panel .aksi-aset small { flex-basis: 100%; opacity: .85; }
+.panel .jajar { display: flex; flex-wrap: wrap; gap: .75rem .65rem; padding: .15rem .15rem .3rem; }
+.panel :is(.orang, .keping) { --cat: #fffdf7; --tulis: #1a1a22; --strip: .6rem; padding-left: 1.2rem; }
+.panel .uang { display: grid; grid-template-columns: repeat(2, auto) 1fr repeat(2, auto); gap: .6rem; padding: .15rem .15rem .4rem; align-items: center; text-align: center; font-variant-numeric: tabular-nums; }
+.panel .uang b { white-space: nowrap; }
+.panel .uang button { padding: .6rem .4rem; font-size: .85rem; }
+
+.panel .tujuan { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; }
+.panel .petak-tuju { display: grid; gap: .1rem; align-content: center; text-align: left; background: #fffdf7; color: #1a1a22; border-radius: 8px; border-left: .5rem solid var(--k); box-shadow: inset 0 0 0 1.5px #0e1b3333; padding: .5rem .6rem; overflow-wrap: anywhere; }
+.panel .petak-tuju small { font-weight: 400; }
+.panel .petak-tuju[aria-pressed="true"] { background: #d79f35; }
+.panel .pergi { position: sticky; top: 0; z-index: 1; }
+.panel :is(.baris, .petak-tuju) { filter: none; }
+.panel :is(.baris, .petak-tuju)::after { content: none; }
+.panel :is(.baris, .petak-tuju):is(:active, .sorot) { transform: none; background: #eebd55; }
+@media (hover: hover) { .panel :is(.baris, .petak-tuju):hover { background: #eebd55; } }
+.panel > .utama { margin: .15rem .15rem .4rem; }

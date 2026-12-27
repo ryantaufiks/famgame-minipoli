@@ -1,0 +1,15 @@
+# Data keluarga dan kode masuk: jangan pernah diunggah
+sesi/
+
+# Berkas sampah macOS, Python, dan cadangan Blender
+._*
+.DS_Store
+__pycache__/
+*.pyc
+*.blend1
+
+# Setelan lokal
+.claude/
+
+# Render percobaan
+render/uji/

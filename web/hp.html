@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#21150d">
+<title>Pengendali Minipoli</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="{{v}}/tombol.css">
+<link rel="stylesheet" href="{{v}}/hp.css">
+<link rel="stylesheet" href="{{v}}/panel.css">
+</head>
+<body data-lihat="tunggu">
+<p id="putus" role="status" hidden></p>
+<p id="galat" role="status"></p>
+
+<section id="kode">
+  <h1><img class="logo" src="{{v}}/aset/logo.webp" alt="Minipoli Internasional, By. Arsya" width="1500" height="780"></h1>
+  <div class="jendela">
+  <p>Pakai nama keluarga dan kode yang dibuat di layar TV.</p>
+  <form id="f-kode">
+    <label for="i-nama">Nama keluarga</label><input id="i-nama" maxlength="20" autocomplete="off" autocapitalize="words" spellcheck="false">
+    <label for="i-kode">Kode 4 angka</label><input id="i-kode" maxlength="4" inputmode="numeric" autocomplete="off">
+    <button>Gabung</button>
+  </form>
+  <div class="pita" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<section id="tunggu"><p id="t-tunggu">Menyambungkan…</p><button type="button" class="ganti">Masuk dengan nama keluarga</button></section>
+
+<section id="lowong">
+  <h1 id="l-judul"></h1>
+  <div id="l-daftar"></div>
+  <button type="button" class="ganti">Ganti keluarga</button>
+  <a id="ke-papan" href="/?papan">Buka papan di layar ini</a>
+</section>
+
+<section id="kendali">
+  <header><img id="foto" alt="" hidden><div><strong id="aku"></strong><span id="status" aria-live="polite"></span></div><div id="kanan"><b id="saldo"></b><span id="sisa"></span></div></header>
+  <div id="tab" class="tab"><button type="button" data-tab="main" data-ikon="tangan">Kursor</button><button type="button" data-tab="aset" data-ikon="aset">Aset</button><button type="button" data-tab="tukar" data-ikon="tukar">Tukar</button></div>
+  <div id="atur">
+    <label for="nama">Nama kamu</label>
+    <input id="nama" maxlength="14" autocomplete="off" enterkeyhint="done">
+    <div id="hewan"></div>
+  </div>
+  <div id="hasil" hidden><img src="{{v}}/aset/piala.webp" alt="Piala"><div><strong id="h-judul"></strong><p id="h-ket"></p></div></div>
+  <div id="alas" aria-label="Alas kursor"><p>Geser untuk menggerakkan kursor di TV<br>Ketuk untuk memilih<br>Dua jari untuk memutar dan zoom</p></div>
+  <div id="panel" class="panel"></div>
+  <div id="putusan"><p id="p-judul"></p><p id="p-ket"></p><div id="p-tombol"></div></div>
+  <button type="button" id="aksi"></button>
+  <button type="button" id="ayun" aria-pressed="false" hidden></button>
+</section>
+<script type="module" src="{{v}}/js/hp.js"></script>
+</body>
+</html>

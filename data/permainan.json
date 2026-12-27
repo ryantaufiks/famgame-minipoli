@@ -1,0 +1,957 @@
+{
+ "gaji_start": 2000,
+ "hewan": [
+  "Singa",
+  "Harimau",
+  "Rubah",
+  "Kelinci",
+  "Panther"
+ ],
+ "maks_pemain": 4,
+ "pecahan_uang": [
+  10,
+  20,
+  50,
+  100,
+  200,
+  500,
+  1000,
+  5000
+ ],
+ "petak": [
+  {
+   "petak": 0,
+   "jenis": "sudut",
+   "nama": "START",
+   "warna": null,
+   "nilai": 0
+  },
+  {
+   "petak": 1,
+   "jenis": "negara",
+   "nama": "Indonesia",
+   "warna": "cokelat",
+   "nilai": 600
+  },
+  {
+   "petak": 2,
+   "jenis": "dana",
+   "nama": "Dana Umum",
+   "warna": null,
+   "nilai": 0
+  },
+  {
+   "petak": 3,
+   "jenis": "negara",
+   "nama": "Malaysia",
+   "warna": "cokelat",
+   "nilai": 700
+  },
+  {
+   "petak": 4,
+   "jenis": "pajak",
+   "nama": "Pajak Jalan",
+   "warna": null,
+   "nilai": 1000
+  },
+  {
+   "petak": 5,
+   "jenis": "stasiun",
+   "nama": "Bandara Changi",
+   "warna": null,
+   "nilai": 2000
+  },
+  {
+   "petak": 6,
+   "jenis": "negara",
+   "nama": "Singapura",
+   "warna": "biru_muda",
+   "nilai": 1000
+  },
+  {
+   "petak": 7,
+   "jenis": "kesempatan",
+   "nama": "Kesempatan",
+   "warna": null,
+   "nilai": 0
+  },
+  {
+   "petak": 8,
+   "jenis": "negara",
+   "nama": "Hong Kong",
+   "warna": "biru_muda",
+   "nilai": 1100
+  },
+  {
+   "petak": 9,
+   "jenis": "negara",
+   "nama": "Taiwan",
+   "warna": "biru_muda",
+   "nilai": 1200
+  },
+  {
+   "petak": 10,
+   "jenis": "sudut",
+   "nama": "PENJARA",
+   "warna": null,
+   "nilai": 0
+  },
+  {
+   "petak": 11,
+   "jenis": "negara",
+   "nama": "Filipina",
+   "warna": "pink",
+   "nilai": 1400
+  },
+  {
+   "petak": 12,
+   "jenis": "usaha",
+   "nama": "Perusahaan Listrik",
+   "warna": null,
+   "nilai": 1500
+  },
+  {
+   "petak": 13,
+   "jenis": "negara",
+   "nama": "Thailand",
+   "warna": "pink",
+   "nilai": 1500
+  },
+  {
+   "petak": 14,
+   "jenis": "negara",
+   "nama": "Vietnam",
+   "warna": "pink",
+   "nilai": 1600
+  },
+  {
+   "petak": 15,
+   "jenis": "stasiun",
+   "nama": "Terminal Bis Tokyo",
+   "warna": null,
+   "nilai": 2000
+  },
+  {
+   "petak": 16,
+   "jenis": "negara",
+   "nama": "Jepang",
+   "warna": "oranye",
+   "nilai": 1800
+  },
+  {
+   "petak": 17,
+   "jenis": "dana",
+   "nama": "Dana Umum",
+   "warna": null,
+   "nilai": 0
+  },
+  {
+   "petak": 18,
+   "jenis": "negara",
+   "nama": "Korea",
+   "warna": "oranye",
+   "nilai": 1900
+  },
+  {
+   "petak": 19,
+   "jenis": "negara",
+   "nama": "India",
+   "warna": "oranye",
+   "nilai": 2000
+  },
+  {
+   "petak": 20,
+   "jenis": "sudut",
+   "nama": "PARKIR BEBAS",
+   "warna": null,
+   "nilai": 0
+  },
+  {
+   "petak": 21,
+   "jenis": "negara",
+   "nama": "RRC",
+   "warna": "merah",
+   "nilai": 2200
+  },
+  {
+   "petak": 22,
+   "jenis": "kesempatan",
+   "nama": "Kesempatan",
+   "warna": null,
+   "nilai": 0
+  },
+  {
+   "petak": 23,
+   "jenis": "negara",
+   "nama": "Uni Soviet",
+   "warna": "merah",
+   "nilai": 2300
+  },
+  {
+   "petak": 24,
+   "jenis": "negara",
+   "nama": "Italia",
+   "warna": "merah",
+   "nilai": 2400
+  },
+  {
+   "petak": 25,
+   "jenis": "stasiun",
+   "nama": "Stasiun London",
+   "warna": null,
+   "nilai": 2000
+  },
+  {
+   "petak": 26,
+   "jenis": "negara",
+   "nama": "Inggris",
+   "warna": "kuning",
+   "nilai": 2600
+  },
+  {
+   "petak": 27,
+   "jenis": "negara",
+   "nama": "Prancis",
+   "warna": "kuning",
+   "nilai": 2700
+  },
+  {
+   "petak": 28,
+   "jenis": "usaha",
+   "nama": "Perusahaan Air",
+   "warna": null,
+   "nilai": 1500
+  },
+  {
+   "petak": 29,
+   "jenis": "negara",
+   "nama": "Belanda",
+   "warna": "kuning",
+   "nilai": 2800
+  },
+  {
+   "petak": 30,
+   "jenis": "sudut",
+   "nama": "MASUK PENJARA",
+   "warna": null,
+   "nilai": 0
+  },
+  {
+   "petak": 31,
+   "jenis": "negara",
+   "nama": "Kanada",
+   "warna": "hijau",
+   "nilai": 3000
+  },
+  {
+   "petak": 32,
+   "jenis": "negara",
+   "nama": "Amerika Serikat",
+   "warna": "hijau",
+   "nilai": 3100
+  },
+  {
+   "petak": 33,
+   "jenis": "dana",
+   "nama": "Dana Umum",
+   "warna": null,
+   "nilai": 0
+  },
+  {
+   "petak": 34,
+   "jenis": "negara",
+   "nama": "Brasil",
+   "warna": "hijau",
+   "nilai": 3200
+  },
+  {
+   "petak": 35,
+   "jenis": "stasiun",
+   "nama": "Pelabuhan Sydney",
+   "warna": null,
+   "nilai": 2000
+  },
+  {
+   "petak": 36,
+   "jenis": "kesempatan",
+   "nama": "Kesempatan",
+   "warna": null,
+   "nilai": 0
+  },
+  {
+   "petak": 37,
+   "jenis": "negara",
+   "nama": "Australia",
+   "warna": "biru_tua",
+   "nilai": 3600
+  },
+  {
+   "petak": 38,
+   "jenis": "pajak",
+   "nama": "Pajak Istimewa",
+   "warna": null,
+   "nilai": 1500
+  },
+  {
+   "petak": 39,
+   "jenis": "negara",
+   "nama": "Afrika",
+   "warna": "biru_tua",
+   "nilai": 4000
+  }
+ ],
+ "hak_milik": [
+  {
+   "petak": 1,
+   "jenis": "negara",
+   "nama": "Indonesia",
+   "warna": "cokelat",
+   "harga": 600,
+   "hipotek": 300,
+   "tebus": 330,
+   "sewa": [
+    30,
+    110,
+    300,
+    900,
+    1620,
+    2520
+   ],
+   "biaya_bangun": 500
+  },
+  {
+   "petak": 3,
+   "jenis": "negara",
+   "nama": "Malaysia",
+   "warna": "cokelat",
+   "harga": 700,
+   "hipotek": 350,
+   "tebus": 390,
+   "sewa": [
+    40,
+    130,
+    370,
+    1090,
+    1920,
+    2960
+   ],
+   "biaya_bangun": 500
+  },
+  {
+   "petak": 5,
+   "jenis": "stasiun",
+   "nama": "Bandara Changi",
+   "warna": null,
+   "harga": 2000,
+   "hipotek": 1000,
+   "tebus": 1100,
+   "sewa": [
+    250,
+    500,
+    1000,
+    2000
+   ]
+  },
+  {
+   "petak": 6,
+   "jenis": "negara",
+   "nama": "Singapura",
+   "warna": "biru_muda",
+   "harga": 1000,
+   "hipotek": 500,
+   "tebus": 550,
+   "sewa": [
+    60,
+    220,
+    620,
+    1740,
+    2880,
+    4290
+   ],
+   "biaya_bangun": 500
+  },
+  {
+   "petak": 8,
+   "jenis": "negara",
+   "nama": "Hong Kong",
+   "warna": "biru_muda",
+   "harga": 1100,
+   "hipotek": 550,
+   "tebus": 600,
+   "sewa": [
+    70,
+    250,
+    710,
+    1970,
+    3220,
+    4750
+   ],
+   "biaya_bangun": 500
+  },
+  {
+   "petak": 9,
+   "jenis": "negara",
+   "nama": "Taiwan",
+   "warna": "biru_muda",
+   "harga": 1200,
+   "hipotek": 600,
+   "tebus": 660,
+   "sewa": [
+    80,
+    280,
+    810,
+    2220,
+    3570,
+    5210
+   ],
+   "biaya_bangun": 500
+  },
+  {
+   "petak": 11,
+   "jenis": "negara",
+   "nama": "Filipina",
+   "warna": "pink",
+   "harga": 1400,
+   "hipotek": 700,
+   "tebus": 770,
+   "sewa": [
+    90,
+    360,
+    1030,
+    2760,
+    4290,
+    6140
+   ],
+   "biaya_bangun": 1000
+  },
+  {
+   "petak": 12,
+   "jenis": "usaha",
+   "nama": "Perusahaan Listrik",
+   "warna": null,
+   "harga": 1500,
+   "hipotek": 750,
+   "tebus": 830,
+   "pengali_dadu": [
+    40,
+    100
+   ]
+  },
+  {
+   "petak": 13,
+   "jenis": "negara",
+   "nama": "Thailand",
+   "warna": "pink",
+   "harga": 1500,
+   "hipotek": 750,
+   "tebus": 830,
+   "sewa": [
+    100,
+    400,
+    1150,
+    3040,
+    4670,
+    6620
+   ],
+   "biaya_bangun": 1000
+  },
+  {
+   "petak": 14,
+   "jenis": "negara",
+   "nama": "Vietnam",
+   "warna": "pink",
+   "harga": 1600,
+   "hipotek": 800,
+   "tebus": 880,
+   "sewa": [
+    120,
+    440,
+    1270,
+    3340,
+    5050,
+    7100
+   ],
+   "biaya_bangun": 1000
+  },
+  {
+   "petak": 15,
+   "jenis": "stasiun",
+   "nama": "Terminal Bis Tokyo",
+   "warna": null,
+   "harga": 2000,
+   "hipotek": 1000,
+   "tebus": 1100,
+   "sewa": [
+    250,
+    500,
+    1000,
+    2000
+   ]
+  },
+  {
+   "petak": 16,
+   "jenis": "negara",
+   "nama": "Jepang",
+   "warna": "oranye",
+   "harga": 1800,
+   "hipotek": 900,
+   "tebus": 990,
+   "sewa": [
+    140,
+    530,
+    1540,
+    3970,
+    5840,
+    8070
+   ],
+   "biaya_bangun": 1000
+  },
+  {
+   "petak": 18,
+   "jenis": "negara",
+   "nama": "Korea",
+   "warna": "oranye",
+   "harga": 1900,
+   "hipotek": 950,
+   "tebus": 1040,
+   "sewa": [
+    150,
+    570,
+    1680,
+    4300,
+    6260,
+    8560
+   ],
+   "biaya_bangun": 1000
+  },
+  {
+   "petak": 19,
+   "jenis": "negara",
+   "nama": "India",
+   "warna": "oranye",
+   "harga": 2000,
+   "hipotek": 1000,
+   "tebus": 1100,
+   "sewa": [
+    160,
+    620,
+    1820,
+    4650,
+    6680,
+    9060
+   ],
+   "biaya_bangun": 1000
+  },
+  {
+   "petak": 21,
+   "jenis": "negara",
+   "nama": "RRC",
+   "warna": "merah",
+   "harga": 2200,
+   "hipotek": 1100,
+   "tebus": 1210,
+   "sewa": [
+    190,
+    730,
+    2140,
+    5370,
+    7540,
+    10070
+   ],
+   "biaya_bangun": 1500
+  },
+  {
+   "petak": 23,
+   "jenis": "negara",
+   "nama": "Uni Soviet",
+   "warna": "merah",
+   "harga": 2300,
+   "hipotek": 1150,
+   "tebus": 1260,
+   "sewa": [
+    200,
+    780,
+    2300,
+    5750,
+    7990,
+    10580
+   ],
+   "biaya_bangun": 1500
+  },
+  {
+   "petak": 24,
+   "jenis": "negara",
+   "nama": "Italia",
+   "warna": "merah",
+   "harga": 2400,
+   "hipotek": 1200,
+   "tebus": 1320,
+   "sewa": [
+    220,
+    840,
+    2470,
+    6140,
+    8450,
+    11100
+   ],
+   "biaya_bangun": 1500
+  },
+  {
+   "petak": 25,
+   "jenis": "stasiun",
+   "nama": "Stasiun London",
+   "warna": null,
+   "harga": 2000,
+   "hipotek": 1000,
+   "tebus": 1100,
+   "sewa": [
+    250,
+    500,
+    1000,
+    2000
+   ]
+  },
+  {
+   "petak": 26,
+   "jenis": "negara",
+   "nama": "Inggris",
+   "warna": "kuning",
+   "harga": 2600,
+   "hipotek": 1300,
+   "tebus": 1430,
+   "sewa": [
+    240,
+    960,
+    2830,
+    6960,
+    9390,
+    12140
+   ],
+   "biaya_bangun": 1500
+  },
+  {
+   "petak": 27,
+   "jenis": "negara",
+   "nama": "Prancis",
+   "warna": "kuning",
+   "harga": 2700,
+   "hipotek": 1350,
+   "tebus": 1490,
+   "sewa": [
+    260,
+    1020,
+    3020,
+    7390,
+    9870,
+    12670
+   ],
+   "biaya_bangun": 1500
+  },
+  {
+   "petak": 28,
+   "jenis": "usaha",
+   "nama": "Perusahaan Air",
+   "warna": null,
+   "harga": 1500,
+   "hipotek": 750,
+   "tebus": 830,
+   "pengali_dadu": [
+    40,
+    100
+   ]
+  },
+  {
+   "petak": 29,
+   "jenis": "negara",
+   "nama": "Belanda",
+   "warna": "kuning",
+   "harga": 2800,
+   "hipotek": 1400,
+   "tebus": 1540,
+   "sewa": [
+    280,
+    1080,
+    3210,
+    7820,
+    10370,
+    13210
+   ],
+   "biaya_bangun": 1500
+  },
+  {
+   "petak": 31,
+   "jenis": "negara",
+   "nama": "Kanada",
+   "warna": "hijau",
+   "harga": 3000,
+   "hipotek": 1500,
+   "tebus": 1650,
+   "sewa": [
+    310,
+    1220,
+    3620,
+    8740,
+    11380,
+    14290
+   ],
+   "biaya_bangun": 2000
+  },
+  {
+   "petak": 32,
+   "jenis": "negara",
+   "nama": "Amerika Serikat",
+   "warna": "hijau",
+   "harga": 3100,
+   "hipotek": 1550,
+   "tebus": 1710,
+   "sewa": [
+    330,
+    1290,
+    3830,
+    9210,
+    11900,
+    14840
+   ],
+   "biaya_bangun": 2000
+  },
+  {
+   "petak": 34,
+   "jenis": "negara",
+   "nama": "Brasil",
+   "warna": "hijau",
+   "harga": 3200,
+   "hipotek": 1600,
+   "tebus": 1760,
+   "sewa": [
+    340,
+    1360,
+    4050,
+    9690,
+    12430,
+    15400
+   ],
+   "biaya_bangun": 2000
+  },
+  {
+   "petak": 35,
+   "jenis": "stasiun",
+   "nama": "Pelabuhan Sydney",
+   "warna": null,
+   "harga": 2000,
+   "hipotek": 1000,
+   "tebus": 1100,
+   "sewa": [
+    250,
+    500,
+    1000,
+    2000
+   ]
+  },
+  {
+   "petak": 37,
+   "jenis": "negara",
+   "nama": "Australia",
+   "warna": "biru_tua",
+   "harga": 3600,
+   "hipotek": 1800,
+   "tebus": 1980,
+   "sewa": [
+    420,
+    1660,
+    4980,
+    11750,
+    14640,
+    17660
+   ],
+   "biaya_bangun": 2000
+  },
+  {
+   "petak": 39,
+   "jenis": "negara",
+   "nama": "Afrika",
+   "warna": "biru_tua",
+   "harga": 4000,
+   "hipotek": 2000,
+   "tebus": 2200,
+   "sewa": [
+    500,
+    2000,
+    6000,
+    14000,
+    17000,
+    20000
+   ],
+   "biaya_bangun": 2000
+  }
+ ],
+ "kesempatan": [
+  {
+   "teks": "Maju ke START. Terima $ 2.000.",
+   "aksi": "maju_ke",
+   "nilai": 0
+  },
+  {
+   "teks": "Saatnya safari! Maju ke AFRIKA.",
+   "aksi": "maju_ke",
+   "nilai": 39
+  },
+  {
+   "teks": "Musim sakura tiba. Maju ke JEPANG. Jika lewat START, terima $ 2.000.",
+   "aksi": "maju_ke",
+   "nilai": 16
+  },
+  {
+   "teks": "Naik kereta ke STASIUN LONDON. Jika lewat START, terima $ 2.000.",
+   "aksi": "maju_ke",
+   "nilai": 25
+  },
+  {
+   "teks": "Belanja akhir pekan. Maju ke SINGAPURA. Jika lewat START, terima $ 2.000.",
+   "aksi": "maju_ke",
+   "nilai": 6
+  },
+  {
+   "teks": "Maju ke terminal terdekat. Jika sudah dimiliki, bayar sewa dua kali lipat.",
+   "aksi": "terminal_terdekat",
+   "nilai": 2
+  },
+  {
+   "teks": "Ketinggalan pesawat. Mundur 3 petak.",
+   "aksi": "mundur",
+   "nilai": 3
+  },
+  {
+   "teks": "Paspor kedaluwarsa. Langsung MASUK PENJARA, tanpa melewati START.",
+   "aksi": "penjara",
+   "nilai": 0
+  },
+  {
+   "teks": "BEBAS DARI PENJARA. Simpan kartu ini sampai dipakai atau dijual.",
+   "aksi": "bebas_penjara",
+   "nilai": 0
+  },
+  {
+   "teks": "Fotomu menang lomba dunia. Terima $ 1.000.",
+   "aksi": "terima",
+   "nilai": 1000
+  },
+  {
+   "teks": "Video liburanmu viral. Terima $ 1.500.",
+   "aksi": "terima",
+   "nilai": 1500
+  },
+  {
+   "teks": "Bank membagikan dividen. Terima $ 500.",
+   "aksi": "terima",
+   "nilai": 500
+  },
+  {
+   "teks": "Kena tilang di luar negeri. Bayar $ 150.",
+   "aksi": "bayar",
+   "nilai": 150
+  },
+  {
+   "teks": "Koper hilang di bandara. Bayar $ 300.",
+   "aksi": "bayar",
+   "nilai": 300
+  },
+  {
+   "teks": "Giliranmu mentraktir. Bayar $ 250 kepada setiap pemain.",
+   "aksi": "bayar_tiap_pemain",
+   "nilai": 250
+  },
+  {
+   "teks": "Renovasi bangunan. Bayar $ 250 per rumah dan $ 1.000 per hotel.",
+   "aksi": "bayar_bangunan",
+   "nilai": [
+    250,
+    1000
+   ]
+  }
+ ],
+ "dana_umum": [
+  {
+   "teks": "Maju ke START. Terima $ 2.000.",
+   "aksi": "maju_ke",
+   "nilai": 0
+  },
+  {
+   "teks": "Bank salah hitung dan kamu untung. Terima $ 2.000.",
+   "aksi": "terima",
+   "nilai": 2000
+  },
+  {
+   "teks": "THR cair! Terima $ 1.000.",
+   "aksi": "terima",
+   "nilai": 1000
+  },
+  {
+   "teks": "Kamu menerima warisan. Terima $ 1.000.",
+   "aksi": "terima",
+   "nilai": 1000
+  },
+  {
+   "teks": "Panen raya berhasil. Terima $ 500.",
+   "aksi": "terima",
+   "nilai": 500
+  },
+  {
+   "teks": "Kelebihan pajak dikembalikan. Terima $ 200.",
+   "aksi": "terima",
+   "nilai": 200
+  },
+  {
+   "teks": "Juara dua lomba 17 Agustus. Terima $ 100.",
+   "aksi": "terima",
+   "nilai": 100
+  },
+  {
+   "teks": "Kamu berulang tahun. Terima $ 100 dari setiap pemain.",
+   "aksi": "terima_tiap_pemain",
+   "nilai": 100
+  },
+  {
+   "teks": "Menang arisan. Terima $ 500 dari setiap pemain.",
+   "aksi": "terima_tiap_pemain",
+   "nilai": 500
+  },
+  {
+   "teks": "BEBAS DARI PENJARA. Simpan kartu ini sampai dipakai atau dijual.",
+   "aksi": "bebas_penjara",
+   "nilai": 0
+  },
+  {
+   "teks": "Terlibat perkara. Langsung MASUK PENJARA, tanpa melewati START.",
+   "aksi": "penjara",
+   "nilai": 0
+  },
+  {
+   "teks": "Biaya dokter. Bayar $ 500.",
+   "aksi": "bayar",
+   "nilai": 500
+  },
+  {
+   "teks": "Biaya rumah sakit. Bayar $ 1.000.",
+   "aksi": "bayar",
+   "nilai": 1000
+  },
+  {
+   "teks": "Uang sekolah anak. Bayar $ 750.",
+   "aksi": "bayar",
+   "nilai": 750
+  },
+  {
+   "teks": "Sumbangan gotong royong. Bayar $ 200.",
+   "aksi": "bayar",
+   "nilai": 200
+  },
+  {
+   "teks": "Iuran perbaikan jalan. Bayar $ 300 per rumah dan $ 900 per hotel.",
+   "aksi": "bayar_bangunan",
+   "nilai": [
+    300,
+    900
+   ]
+  }
+ ]
+}

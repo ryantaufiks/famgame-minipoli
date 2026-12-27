@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minipoli Internasional</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="{{v}}/tombol.css">
+<link rel="stylesheet" href="{{v}}/gaya.css">
+<link rel="stylesheet" href="{{v}}/panel.css">
+<script type="importmap">
+{"imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+}}
+</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js">
+<link rel="modulepreload" href="{{v}}/js/main.js">
+<link rel="modulepreload" href="{{v}}/js/dunia.js">
+<link rel="modulepreload" href="{{v}}/js/aturan.js">
+<link rel="modulepreload" href="{{v}}/js/panel.js">
+<link rel="modulepreload" href="{{v}}/js/gestur.js">
+<link rel="modulepreload" href="{{v}}/js/sambungan.js">
+<link rel="modulepreload" href="{{v}}/js/suara.js">
+<link rel="modulepreload" href="{{v}}/js/ketik.js">
+<link rel="modulepreload" href="{{v}}/js/adegan.js">
+<link rel="preload" as="image" href="{{v}}/aset/logo.webp">
+<link rel="preload" as="fetch" href="{{v}}/aset/papan.glb" crossorigin>
+<link rel="preload" as="fetch" href="{{v}}/aset/bidak.glb" crossorigin>
+</head>
+<body data-fase="muat">
+<canvas id="kanvas" aria-label="Papan Minipoli 3D"></canvas>
+<div id="balon"></div>
+
+<section id="muat">
+  <img class="logo" src="{{v}}/aset/logo.webp" alt="Minipoli Internasional, By. Arsya" width="1500" height="780">
+  <p id="muat-teks">Menyiapkan papan…</p>
+  <div class="bilah"><i id="muat-bilah"></i></div>
+</section>
+
+<section id="keluarga" hidden>
+  <form id="f-keluarga" autocomplete="off">
+    <h1><img class="logo" src="{{v}}/aset/logo.webp" alt="Minipoli Internasional, By. Arsya" width="1500" height="780"></h1>
+    <div class="jendela">
+    <div class="pita" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div id="k-hp"><p>Mau main pakai HP ini?</p><div class="aksi"><a class="tombol" href="/hp">Masuk sebagai pemain</a></div><p>Halaman ini untuk papan di TV atau PC.</p></div>
+    <div id="k-bentrok" hidden><p id="k-b-teks"></p><div class="aksi" id="k-b-aksi"></div></div>
+    <div id="k-ada" hidden><p id="k-siapa"></p><div class="aksi"><button type="button" id="k-terus" class="utama">Lanjut main</button><button type="button" id="k-lain" class="utama">Keluarga lain</button></div></div>
+    <div class="isian-baris" id="k-isian"><div class="isian"><label for="k-nama">Nama keluarga</label><input id="k-nama" maxlength="20" autocomplete="off" spellcheck="false"></div>
+    <div class="isian"><label for="k-pin">Kode 4 angka</label><input id="k-pin" maxlength="4" inputmode="numeric" pattern="[0-9]{4}" autocomplete="off"></div></div>
+    <p id="k-galat" role="alert"></p>
+    <div class="aksi" id="k-aksi"><button type="button" id="k-buat" class="utama">Buat keluarga baru</button><button type="button" id="k-masuk" class="utama">Lanjutkan</button></div>
+    <p id="k-ket"></p>
+    </div>
+  </form>
+</section>
+
+<section id="siap" hidden>
+  <header>
+    <h1>Pilih bidak</h1>
+    <p id="siap-keluarga"></p>
+    <p id="siap-petunjuk"></p>
+  </header>
+  <div id="siap-kartu" class="jendela">
+  <div id="hewan"></div>
+  <form id="pemain" autocomplete="off"></form>
+  <div class="aksi">
+    <button type="button" id="tambah" class="tipis" data-ikon="tambah">Tambah pemain</button>
+    <button type="button" id="batas" class="tipis" data-ikon="jam"></button>
+    <button type="button" id="mulai" class="utama" data-ikon="dadu">Mulai main</button>
+  </div>
+  <div class="pita" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<section id="main" hidden>
+  <ol id="daftar"></ol>
+  <aside id="kartu" hidden aria-live="polite"></aside>
+  <div id="kendali">
+    <p id="status" class="papan" aria-live="polite"></p>
+    <p id="petunjuk" class="papan gantung"></p>
+    <div id="pilihan"></div>
+  </div>
+  <aside id="kelola" hidden>
+    <header><h2 id="kelola-judul"></h2><button type="button" id="kelola-tutup" data-ikon="silang">Tutup</button></header>
+    <div class="tab"><button type="button" id="tab-aset" data-ikon="aset">Aset</button><button type="button" id="tab-tukar" data-ikon="tukar">Tukar</button></div>
+    <div id="kelola-isi" class="panel"></div>
+  </aside>
+</section>
+
+<section id="adegan" aria-live="polite" hidden></section>
+<div id="ganti" aria-live="polite" hidden></div>
+
+<nav id="alat">
+  <button type="button" id="btn-hp" data-ikon="hp" aria-pressed="false" hidden>HP pemain</button>
+  <button type="button" id="btn-suara" data-ikon="suara">Suara</button>
+  <button type="button" id="btn-menu" data-ikon="menu" aria-expanded="false" aria-controls="menu">Menu</button>
+  <div id="menu">
+    <button type="button" id="btn-gestur" data-ikon="tangan" aria-pressed="false">Gestur tangan</button>
+    <button type="button" id="btn-kamera" data-ikon="kamera" aria-pressed="true" hidden>Kamera otomatis</button>
+    <button type="button" id="btn-keluar" data-ikon="keluar" hidden>Ganti keluarga</button>
+    <hr>
+    <button type="button" id="btn-akhiri" data-ikon="bendera" hidden>Akhiri permainan</button>
+    <button type="button" id="btn-ulang" data-ikon="ulang" hidden>Permainan baru</button>
+  </div>
+</nav>
+
+<aside id="undang" hidden>
+  <h2>Main pakai HP</h2>
+  <div id="qr"></div>
+  <p id="undang-cara"></p>
+  <p class="manual">Atau buka <b id="undang-alamat"></b> lalu isi nama keluarga <b id="undang-kode"></b> dan kode 4 angka kalian</p>
+</aside>
+
+<div id="ketik" role="dialog" aria-label="Papan ketik" hidden></div>
+
+<div id="cermin" hidden>
+  <div class="layar"><video id="video" playsinline muted></video><canvas id="rangka"></canvas></div>
+  <p id="baca">Tunjukkan tanganmu ke kamera</p>
+</div>
+<div id="kursor" hidden>
+  <svg viewBox="0 0 64 72" width="64" height="72" aria-hidden="true">
+    <defs>
+      <g id="g-tunjuk"><rect x="19" y="4" width="12" height="42" rx="6"/><rect x="30" y="24" width="11" height="24" rx="5.5"/><rect x="40" y="27" width="10" height="22" rx="5"/><rect x="49" y="31" width="9" height="20" rx="4.5"/><rect x="19" y="36" width="39" height="30" rx="11"/><rect x="5" y="33" width="12" height="30" rx="6" transform="rotate(-38 11 48)"/></g>
+      <g id="g-genggam"><rect x="17" y="24" width="12" height="22" rx="6"/><rect x="28" y="21" width="11" height="24" rx="5.5"/><rect x="38" y="23" width="10" height="22" rx="5"/><rect x="47" y="27" width="10" height="20" rx="5"/><rect x="16" y="32" width="41" height="32" rx="12"/><rect x="12" y="38" width="25" height="12" rx="6"/></g>
+    </defs>
+    <g class="buka"><use href="#g-tunjuk" class="tepi"/><use href="#g-tunjuk" class="isi"/><path d="M31 40v8M41 40v8M50 41v7"/></g>
+    <g class="kepal"><use href="#g-genggam" class="tepi"/><use href="#g-genggam" class="isi"/><path d="M29 27v9M39 26v10M48 29v8M18 50h16q4-1 4-6"/></g>
+  </svg>
+</div>
+<div id="kabar" role="status"></div>
+<script type="module" src="{{v}}/js/main.js"></script>
+</body>
+</html>
