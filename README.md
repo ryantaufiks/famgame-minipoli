@@ -15,13 +15,17 @@ Permainan papan keluarga 3D berbahasa Indonesia yang berjalan di browser. TV ata
 
 ## Tampilan
 
-| Layar pembuka | Pilih bidak |
-|---|---|
-| ![Layar pembuka](docs/pembuka.jpg) | ![Pilih bidak](docs/pilih.jpg) |
-
-| Pemenang | Keputusan di HP | Aset di HP |
+| Layar pembuka | Pilih bidak | Pemenang |
 |---|---|---|
-| ![Jendela pemenang](docs/juara.jpg) | <img src="docs/hp-beli.jpg" width="200" alt="Keputusan membeli di HP"> | <img src="docs/hp-aset.jpg" width="200" alt="Daftar aset di HP"> |
+| ![Layar pembuka](docs/pembuka.jpg) | ![Pilih bidak](docs/pilih.jpg) | ![Jendela pemenang](docs/juara.jpg) |
+
+**Pengendali di HP**
+
+<p>
+  <img src="docs/hp-beli.jpg" width="220" alt="Keputusan membeli di HP">
+  &nbsp;&nbsp;
+  <img src="docs/hp-aset.jpg" width="220" alt="Daftar aset di HP">
+</p>
 
 ## Menjalankan
 
